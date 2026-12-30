@@ -15,7 +15,7 @@ A standalone Starbound movement mod that adds a hotkey-activated grappling hook 
 
 ## Installation
 
-**Steam Workshop:** Subscribe to the Workshop item once available.
+**Steam Workshop:** [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866214438).
 
 **Manual:** Download the ZIP from the [GitHub releases page](https://github.com/qwixilver/TerrariaStyleHookshot/releases), close Starbound, and extract the enclosed `TerrariaStyleHookshot` folder into `Starbound/mods/`. Remove earlier manual copies before upgrading. Do not install a manual copy alongside the Workshop copy.
 
