@@ -1,0 +1,24 @@
+{
+  "itemName": "terrariahookshottech",
+  "price": 250,
+  "maxStack": 1,
+  "rarity": "Rare",
+  "description": "Unlocks the Hookshot body tech. Equip it, left-click once, then select Hookshot Tech at a tech console.",
+  "shortdescription": "Hookshot Tech",
+  "tooltipKind": "base",
+  "category": "tech",
+  "twoHanded": false,
+  "inventoryIcon": "/tech/terrariahookshot/terrariahookshot.png",
+  "animation": "/items/active/terrariahookshottech/terrariahookshottech.animation",
+  "animationParts": {
+    "body": "/tech/terrariahookshot/terrariahookshot.png"
+  },
+  "animationCustom": {},
+  "baseOffset": [
+    0.5,
+    0.0
+  ],
+  "scripts": [
+    "/items/active/terrariahookshottech/terrariahookshottech.lua"
+  ]
+}

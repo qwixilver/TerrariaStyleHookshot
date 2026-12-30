@@ -1,0 +1,50 @@
+{
+  "name": "terrariahookshot",
+  "type": "body",
+  "scripts": [
+    "terrariahookshot.lua"
+  ],
+  "animator": "terrariahookshot.animation",
+  "description": "A body tech that fires a Terraria-style hookshot using Secondary Tech Action. Press again while latched to hook-spider; jump fully releases without intentionally spending the leg-tech jump. The hook drops if its anchor block disappears.",
+  "shortDescription": "Hookshot Tech",
+  "rarity": "Rare",
+  "icon": "/tech/terrariahookshot/terrariahookshot.png",
+  "maxRange": 42,
+  "pullSpeed": 42,
+  "controlForce": 600,
+  "stopDistance": 1.15,
+  "visualProjectile": "terrariahookshotvisual",
+  "visualSpeed": 95,
+  "visualDelayMinimum": 0.035,
+  "visualDelayMaximum": 0.18,
+  "missTimeToLive": 0.46,
+  "stuckCancelTime": 0.18,
+  "collisionSet": [
+    "Null",
+    "Block",
+    "Dynamic",
+    "Slippery"
+  ],
+  "chainProjectile": "terrariahookshotchainvisual",
+  "anchorProjectile": "terrariahookshotanchorvisual",
+  "chainVisualSpacing": 1.05,
+  "chainVisualInterval": 0,
+  "chainVisualTimeToLive": 0.022,
+  "chainVisualMaxSegments": 32,
+  "directVelocityPull": true,
+  "tetherLineWidth": 2,
+  "tetherLineColor": [
+    130,
+    210,
+    255,
+    220
+  ],
+  "retargetMaxDrop": 0.18,
+  "retargetFireDelay": 0.01,
+  "anchorProbeDepth": 0.42,
+  "anchorProbeOutside": 0.12,
+  "anchorProbeInterval": 0.035,
+  "jumpReleaseSuppressTime": 0.14,
+  "jumpReleaseVelocityCap": 0,
+  "clearControlsOnJumpRelease": true
+}

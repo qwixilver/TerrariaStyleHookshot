@@ -1,0 +1,27 @@
+{
+  "projectileName": "terrariahookshotvisual",
+  "image": "terrariahookshotvisual.png",
+  "animationCycle": 0.25,
+  "frameNumber": 1,
+  "speed": 95,
+  "timeToLive": 0.25,
+  "piercing": true,
+  "damageKind": "noDamage",
+  "damageType": "NoDamage",
+  "damagePoly": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "physics": "laser",
+  "flippable": true
+}

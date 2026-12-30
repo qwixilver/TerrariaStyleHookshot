@@ -1,0 +1,26 @@
+{
+  "input": [
+    {
+      "item": "ironbar",
+      "count": 4
+    },
+    {
+      "item": "wire",
+      "count": 2
+    },
+    {
+      "item": "plantfibre",
+      "count": 8
+    }
+  ],
+  "output": {
+    "item": "terrariahookshottech",
+    "count": 1
+  },
+  "duration": 0.2,
+  "groups": [
+    "plain",
+    "all",
+    "tools"
+  ]
+}

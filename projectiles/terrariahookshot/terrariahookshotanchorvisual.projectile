@@ -1,0 +1,27 @@
+{
+  "projectileName": "terrariahookshotanchorvisual",
+  "image": "terrariahookshotanchorvisual.png",
+  "animationCycle": 0.25,
+  "frameNumber": 1,
+  "speed": 0.01,
+  "timeToLive": 0.16,
+  "piercing": true,
+  "damageKind": "noDamage",
+  "damageType": "NoDamage",
+  "damagePoly": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "physics": "laser",
+  "flippable": true
+}

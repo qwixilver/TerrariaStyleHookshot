@@ -1,0 +1,13 @@
+{
+  "animatedParts" : {
+    "stateTypes" : {
+      "hook" : {
+        "default" : "idle",
+        "states" : {
+          "idle" : {},
+          "pull" : {}
+        }
+      }
+    }
+  }
+}

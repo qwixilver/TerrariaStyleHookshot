@@ -1,0 +1,50 @@
+{
+  "animatedParts": {
+    "stateTypes": {
+      "activation": {
+        "default": "idle",
+        "states": {
+          "idle": {},
+          "active": {
+            "frames": 1,
+            "cycle": 0.1,
+            "mode": "transition",
+            "transition": "idle"
+          }
+        }
+      }
+    },
+    "parts": {
+      "body": {
+        "properties": {
+          "centered": true,
+          "offset": [
+            0.5,
+            0.0
+          ],
+          "transformationGroups": [
+            "weapon"
+          ],
+          "zLevel": 0
+        },
+        "partStates": {
+          "activation": {
+            "idle": {
+              "properties": {
+                "image": "<partImage>"
+              }
+            },
+            "active": {
+              "properties": {
+                "image": "<partImage>"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "transformationGroups": {
+    "weapon": {}
+  }
+}

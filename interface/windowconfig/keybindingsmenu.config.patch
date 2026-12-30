@@ -1,0 +1,10 @@
+[
+  {
+    "op" : "add",
+    "path" : "/keyActions/player/-",
+    "value" : {
+      "label" : "Secondary Tech Action",
+      "action" : "PlayerTechAction2"
+    }
+  }
+]

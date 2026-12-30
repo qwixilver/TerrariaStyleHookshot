@@ -1,0 +1,8 @@
+{
+  "name": "TerrariaStyleHookshot",
+  "friendlyName": "Terraria-Style Hookshot",
+  "author": "Qwixilver + ChatGPT",
+  "version": "0.6",
+  "description": "Terraria-style hookshot body tech with bindable Secondary Tech Action, hook spidering, anchor break release, and jump-release polish.",
+  "tags": "Tech|Movement|Utilities"
+}
