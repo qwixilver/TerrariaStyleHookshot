@@ -2,7 +2,7 @@
   "name": "TerrariaStyleHookshot",
   "friendlyName": "Terraria-Style Hookshot",
   "author": "Qwixilver + ChatGPT",
-  "version": "0.6",
-  "description": "Terraria-style hookshot body tech with bindable Secondary Tech Action, hook spidering, anchor break release, and jump-release polish.",
+  "version": "1.0.0",
+  "description": "Hotkey-activated grappling body tech for Starbound with direct pull, latch hold, hook spidering, and anchor removal detection. No external mod dependencies.",
   "tags": "Tech|Movement|Utilities"
 }

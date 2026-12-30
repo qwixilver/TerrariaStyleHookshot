@@ -1,0 +1,6 @@
+*.log
+*.zip
+*.pak
+*.bundle
+.DS_Store
+Thumbs.db
